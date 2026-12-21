@@ -49,13 +49,13 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	SpecWarnOrbGroup1 = "신비의 보주 (%s) - 맞으세요, 1그룹",--AI translated (check me)
-	SpecWarnOrbGroup2 = "신비의 보주 (%s) - 맞으세요, 2그룹"--AI translated (check me)
+	SpecWarnOrbGroup1 = "신비의 보주 (%s) - 스킬 맞기, 1조",
+	SpecWarnOrbGroup2 = "신비의 보주 (%s) - 스킬 맞기, 2조"
 }
 
 L:SetOptionLocalization{
-	SpecWarnOrbGroup1 = "1그룹용 $spell:1295752 맞기 특수 알림 보기 (홀수 보주: 1, 3, 5, ...)",--AI translated (check me)
-	SpecWarnOrbGroup2 = "2그룹용 $spell:1295752 맞기 특수 알림 보기 (짝수 보주: 2, 4, 6, ...)"--AI translated (check me)
+	SpecWarnOrbGroup1 = "1조 $spell:1295752 맞기 특수 알림 보기 (홀수 보주: 1, 3, 5, ...)",
+	SpecWarnOrbGroup2 = "2조 $spell:1295752 맞기 특수 알림 보기 (짝수 보주: 2, 4, 6, ...)"
 }
 
 L = DBM:GetModLocalization("SonyaDarkhallow")
@@ -79,7 +79,7 @@ L:SetGeneralLocalization{
 L = DBM:GetModLocalization("BarrowDeepsTrash")
 
 L:SetGeneralLocalization{
-	name = "지하굴 일반몹"--AI translated (check me)
+	name = "지하굴 일반몹"
 }
 
 -----------------------------
