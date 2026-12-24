@@ -151,6 +151,10 @@ L:SetGeneralLocalization{
 	name = "가시 의회"
 }
 
+L:SetMiscLocalization{
+	Baelin = "베일린 애쉬리프"
+}
+
 L = DBM:GetModLocalization("NythustheDreambound")
 
 L:SetGeneralLocalization{

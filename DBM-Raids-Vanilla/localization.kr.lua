@@ -813,7 +813,7 @@ L:SetOptionLocalization{
 	TimerWhelps				= "오닉시아 새끼용 타이머 바 보기",
 	WarnWhelpsSoon			= "오닉시아 새끼용 사전 경고 보기",
 	SoundWTF3				= "전설적인 오닉시아 레이드 영상에서 추출한 재미있는 효과음 재생",
-	WarnTargetCasts			= "오닉시아의 둥지 경비병이 주문을 시전할 때 경고 보기 (내 대상만)"--AI translated (check me)
+	WarnTargetCasts			= "오닉시아의 둥지 경비병이 주문을 시전할 때 경고 보기 (내 대상만 작동)"
 }
 
 L:SetMiscLocalization{
